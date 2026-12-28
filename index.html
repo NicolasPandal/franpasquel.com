@@ -34,31 +34,29 @@ header{margin:18px auto 28px;margin:clamp(6px,2.2svh,26px) auto 28px}
 h1{font-size:1.7rem;font-size:clamp(1.62rem,5.2vw,1.94rem);line-height:1.07;letter-spacing:-.043em;font-weight:730;margin:0 auto 8px;text-wrap:balance}
 p{font-size:1rem;line-height:1.4;font-weight:450;margin:0;letter-spacing:-.015em;color:var(--muted);text-wrap:balance}
 ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-li{position:relative;min-width:0;display:flex;align-items:center;border-radius:17px;border:1px solid var(--line);background:white;box-shadow:0 2px 5px #0c275406,0 5px 16px #0c275405;transition:border-color .16s,box-shadow .16s,transform .16s}
+li{min-width:0;display:flex}
 
 a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;display:flex;align-items:center;justify-content:center;color:inherit;cursor:pointer;border:none}
-a{min-width:0;width:100%;min-height:66px;padding:10px 55px;border-radius:inherit;position:relative;text-decoration:none}
-.icon{display:grid;position:absolute;left:7px;height:46px;width:46px;place-items:center;color:black}
+a{min-width:0;width:100%;min-height:68px;padding:10px 55px;position:relative;text-decoration:none;background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 2px 3px #0c275405}
+.icon{display:grid;position:absolute;left:7px;height:46px;width:46px;place-items:center}
 .icon svg{width:29px;height:29px}
-.icon img{width:46px;height:46px;border-radius:50%;mix-blend-mode:multiply}
-strong{min-width:0;word-break:break-word;font-size:1rem;font-weight:590;line-height:1.26;letter-spacing:-.021em;text-wrap:balance;overflow-wrap:anywhere;color:#101c31}
-button{position:absolute;width:44px;height:44px;border-radius:50%;padding:0;background:transparent;right:3px}
+strong{min-width:0;word-break:break-word;font-size:1rem;font-weight:630;line-height:1.26;letter-spacing:-.021em;text-wrap:balance;overflow-wrap:anywhere}
+button{position:absolute;width:44px;height:44px;border-radius:50%;padding:0}
 button[hidden]{display:none}
-button svg{width:16px;height:16px;fill:#667994}
-#share{top:20px;right:18px;top:max(20px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));background:white;border:1px solid var(--line)}
+#share{top:20px;right:18px;top:max(20px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));background:transparent;color:var(--cream);border:1px solid #f9f7eb73;outline-color:var(--cream)}
 #share svg{width:20px;height:20px;fill:none;stroke:currentColor}
 a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 #notice:not(:empty){position:fixed;bottom:max(24px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:12px 20px;border-radius:24px;pointer-events:none;font-size:.9rem;white-space:nowrap}
-@media(hover:hover){li:hover{border-color:#a5b4cc;transform:translateY(-2px);box-shadow:0 6px 20px #0c275412}button:hover,#share:hover{background:#f1f5fa}}
-li:active{transform:scale(.99)}
+@media(hover:hover){a:hover{border-color:#a5b4cc;box-shadow:0 6px 20px #0c275412}#share:hover{background:#f9f7eb1f}}
+a:active{filter:brightness(.94)}
 @media(max-height:760px){
  :root{--art:86px}main{padding-top:max(12px,env(safe-area-inset-top))}#share{top:max(12px,env(safe-area-inset-top))}
  header{margin:0 auto 20px}.artwork{margin-bottom:14px}
- ol{gap:10px}a{min-height:60px;padding-block:8px}
+ ol{gap:10px}a{min-height:62px;padding-block:8px}
 }
 @media(max-width:360px){
  main{padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
- a{padding-inline:47px}.icon{left:1px}li button{right:1px}
+ a{padding-inline:47px}.icon{left:1px}
  h1{font-size:1.5rem}p{font-size:.95rem}strong{font-size:.91rem}
 }
 @media(max-height:620px){
@@ -66,7 +64,7 @@ li:active{transform:scale(.99)}
  main{padding-top:max(6px,env(safe-area-inset-top));padding-bottom:max(10px,env(safe-area-inset-bottom))}
  #share{top:max(6px,env(safe-area-inset-top))}
  header{margin:0 auto 14px}.artwork{margin-bottom:11px}h1{font-size:1.38rem;margin-bottom:5px}p{line-height:1.25}
- ol{gap:8px}a{min-height:52px;padding-block:6px}
+ ol{gap:8px}a{min-height:54px;padding-block:6px}
 }
 @media(max-height:540px) and (min-width:480px){
  main{max-width:918px}header{margin-top:-28px;max-width:65%}.artwork{max-width:318px}
@@ -76,11 +74,10 @@ li:active{transform:scale(.99)}
  :root{--art:46px}
  header{margin-top:-39px;margin-bottom:11px}.artwork{margin-bottom:9px;max-width:270px}
  h1{font-size:1.2rem}p{font-size:.9rem}
- strong{font-size:.89rem}a{padding:5px 48px;min-height:48px}.icon{left:1px}li button{right:1px}
+ strong{font-size:.89rem}a{padding:5px 48px;min-height:50px}.icon{left:1px}
 }
-@media(max-width:300px){main{padding-inline:8px}a{padding-inline:41px 48px}.icon{width:36px}.icon img{width:34px;height:34px}.icon svg{width:24px;height:24px}.wordmark{font-size:1.3rem}h1{overflow-wrap:anywhere}}
-@media(forced-colors:active){li{border-color:ButtonText}.icon svg,button svg{fill:ButtonText}.icon svg[fill="none"]{fill:none}}
-@media(prefers-reduced-motion:reduce){li{transition:none}li:active,li:hover{transform:none}}
+@media(max-width:300px){main{padding-inline:8px}a{padding-inline:41px 48px}.icon{width:36px}.icon svg{width:24px;height:24px}h1{overflow-wrap:anywhere}}
+@media(forced-colors:active){a{border-color:ButtonText}.icon svg{fill:ButtonText}.icon svg[fill="none"]{fill:none}}
 
 :root{--cream:#f9f7eb;--line:#e5e1d0}
 body{background:var(--ink)}
@@ -96,16 +93,8 @@ main header{margin-top:clamp(30px,5svh,56px);margin-bottom:26px}
 main h1{font:italic 900 clamp(2rem,8.1vw,2.7rem)/1.03 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.055em;text-transform:uppercase}
 main header p{max-width:340px;margin:10px auto 0;line-height:1.4;letter-spacing:-.015em;color:#f9f7ebd1}
 main header b{display:block;font-weight:700;color:var(--cream)}
-li{border-radius:15px;box-shadow:0 2px 3px #0c275405}
-li:first-child{background:var(--ink);border-color:var(--ink);color:var(--cream)}
-li:first-child button svg{fill:var(--cream)}
-li:first-child button:hover{background:#ffffff1a}
-.icon,.icon svg,strong,button{color:inherit}
+li:first-child a{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .icon svg:not([fill=none]){fill:currentColor}
-strong{font-weight:630}
-button svg{fill:var(--muted)}
-#share{background:transparent;color:var(--cream);border-color:#f9f7eb73;outline-color:var(--cream)}
-@media(hover:hover){#share:hover{background:#f9f7eb1f}}
 @media(max-height:760px){main header{margin:26px auto 22px}}
 @media(max-height:620px){main header{margin:14px auto 18px}.artwork{margin-bottom:14px}main h1{font-size:1.8rem}main header p{margin-top:6px}}
 @media(max-height:540px) and (min-width:480px){main{max-width:918px}main header{margin:6px auto 14px}nav{padding-top:12px;padding-bottom:max(12px,env(safe-area-inset-bottom))}}
@@ -115,23 +104,20 @@ button svg{fill:var(--muted)}
 <header><div class="artwork"><svg class="lanes" viewBox="0 0 520 156" aria-hidden="true" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.35">
 <path d="M-10 110 C138 110 112 40 260 40 S380 10 530 10"/><path d="M-10 117 C138 117 112 47 260 47 S380 17 530 17"/><path d="M-10 124 C138 124 112 54 260 54 S380 24 530 24"/><path d="M-10 131 C138 131 112 61 260 61 S380 31 530 31"/><path d="M-10 138 C138 138 112 68 260 68 S380 38 530 38"/><path d="M-10 145 C138 145 112 75 260 75 S380 45 530 45"/><path d="M-10 152 C138 152 112 82 260 82 S380 52 530 52"/>
 </svg><picture><img width="116" height="116" src="/two-guys-instagram.jpg" alt="" fetchpriority="high"></picture></div><h1>Fran Pasquel</h1><p>Escúchame en <b>Two Guys Learning About Life.</b></p></header>
-<nav aria-label="Enlaces de Fran Pasquel"><ol><li><a href="https://www.instagram.com/franpasquel/"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.65"><rect x="3" y="3" width="26" height="26" rx="7.5"/><circle cx="16" cy="16" r="6.35"/></g><circle cx="23.7" cy="8.3" r="1.75"/></svg></span><strong>Instagram de Fran</strong></a><button data-share hidden aria-label="Compartir Instagram de Fran"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="3" r="1.45"/><circle cx="8" cy="8" r="1.45"/><circle cx="8" cy="13" r="1.45"/></svg></button></li><li><a href="https://twoguyslearningaboutlife.com/"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.35"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="5.3" ry="13"/><path d="M4.1 11.4h23.8M4.1 20.6h23.8"/></svg></span><strong>Two Guys Learning About Life</strong></a><button data-share hidden aria-label="Compartir Two Guys Learning About Life"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="3" r="1.45"/><circle cx="8" cy="8" r="1.45"/><circle cx="8" cy="13" r="1.45"/></svg></button></li><li><a href="https://open.spotify.com/show/39AGjpFzdHIlPuL140C8eo"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.4"/><g fill="none" stroke="white" stroke-linecap="round"><path stroke-width="2.6" d="M8 11.9q8.6-3 16 1.1"/><path stroke-width="2.25" d="M9.3 16.7q6.5-2.7 13.4.8"/><path stroke-width="2" d="M10.5 21.2q5.4-2.2 10.7.5"/></g></svg></span><strong>Escucha TGLAL en Spotify</strong></a><button data-share hidden aria-label="Compartir Escucha TGLAL en Spotify"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="3" r="1.45"/><circle cx="8" cy="8" r="1.45"/><circle cx="8" cy="13" r="1.45"/></svg></button></li><li><a href="https://www.youtube.com/@TwoGuysLearningAboutLife"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x=".5" y="3.5" width="31" height="25" rx="7"/><path fill="white" d="M12 11.4Q12 9.5 13.7 10.5L22 15.1Q23.5 16 22 17L13.7 21.6Q12 22.5 12 20.6Z"/></svg></span><strong>Escucha TGLAL en YouTube</strong></a><button data-share hidden aria-label="Compartir Escucha TGLAL en YouTube"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="3" r="1.45"/><circle cx="8" cy="8" r="1.45"/><circle cx="8" cy="13" r="1.45"/></svg></button></li><li><a href="https://podcasts.apple.com/us/podcast/two-guys-learning-about-life/id1893389725"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M21.8 1C22 5 18.8 8 15.4 7.9 15.2 4.4 18.5 1.1 21.8 1ZM28 11.4c-5 3.1-4.4 9.1.9 11.3-1.5 4-4.3 8.3-7.1 8.3-1.9 0-3.1-1.2-5.5-1.2-2.2 0-3.7 1.2-5.5 1.2C7.2 31 3 22.7 3 17.3 3 11.6 6.6 8 11.1 8c2.3 0 4.3 1.5 5.5 1.5 1.3 0 3.5-1.6 6.2-1.6 2.1 0 4.1 1.1 5.2 3.5Z"/></svg></span><strong>Escucha TGLAL en Apple Podcasts</strong></a><button data-share hidden aria-label="Compartir Escucha TGLAL en Apple Podcasts"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="3" r="1.45"/><circle cx="8" cy="8" r="1.45"/><circle cx="8" cy="13" r="1.45"/></svg></button></li></ol></nav>
-<button id="share" data-share hidden aria-label="Compartir esta página"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m0 0L7.5 6.5M12 2l4.5 4.5M7 10H4.5v11h15V10H17" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<nav aria-label="Enlaces de Fran Pasquel"><ol><li><a href="https://www.instagram.com/franpasquel/"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.65"><rect x="3" y="3" width="26" height="26" rx="7.5"/><circle cx="16" cy="16" r="6.35"/></g><circle cx="23.7" cy="8.3" r="1.75"/></svg></span><strong>Instagram de Fran</strong></a></li><li><a href="https://twoguyslearningaboutlife.com/"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.35"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="5.3" ry="13"/><path d="M4.1 11.4h23.8M4.1 20.6h23.8"/></svg></span><strong>Two Guys Learning About Life</strong></a></li><li><a href="https://open.spotify.com/show/39AGjpFzdHIlPuL140C8eo"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.4"/><g fill="none" stroke="white" stroke-linecap="round"><path stroke-width="2.6" d="M8 11.9q8.6-3 16 1.1"/><path stroke-width="2.25" d="M9.3 16.7q6.5-2.7 13.4.8"/><path stroke-width="2" d="M10.5 21.2q5.4-2.2 10.7.5"/></g></svg></span><strong>Escucha TGLAL en Spotify</strong></a></li><li><a href="https://www.youtube.com/@TwoGuysLearningAboutLife"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x=".5" y="3.5" width="31" height="25" rx="7"/><path fill="white" d="M12 11.4Q12 9.5 13.7 10.5L22 15.1Q23.5 16 22 17L13.7 21.6Q12 22.5 12 20.6Z"/></svg></span><strong>Escucha TGLAL en YouTube</strong></a></li><li><a href="https://podcasts.apple.com/us/podcast/two-guys-learning-about-life/id1893389725"><span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M21.8 1C22 5 18.8 8 15.4 7.9 15.2 4.4 18.5 1.1 21.8 1ZM28 11.4c-5 3.1-4.4 9.1.9 11.3-1.5 4-4.3 8.3-7.1 8.3-1.9 0-3.1-1.2-5.5-1.2-2.2 0-3.7 1.2-5.5 1.2C7.2 31 3 22.7 3 17.3 3 11.6 6.6 8 11.1 8c2.3 0 4.3 1.5 5.5 1.5 1.3 0 3.5-1.6 6.2-1.6 2.1 0 4.1 1.1 5.2 3.5Z"/></svg></span><strong>Escucha TGLAL en Apple Podcasts</strong></a></li></ol></nav>
+<button id="share" type="button" hidden aria-label="Compartir esta página"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m0 0L7.5 6.5M12 2l4.5 4.5M7 10H4.5v11h15V10H17" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 <div id="notice" role="status"></div></main><script>const notice=document.getElementById('notice')
 let announce
-for(const button of document.querySelectorAll('button[data-share]')){
-  button.hidden=false
-  button.onclick=async()=>{
-    const link=button.closest('li')?.querySelector('a')
-    const title=link?.querySelector('strong')?.textContent || document.querySelector('h1').textContent
-    const url=link?.href || document.querySelector('link[rel=canonical]').href
-    try {
-      if(navigator.share){await navigator.share({title,url});return}
-      await navigator.clipboard.writeText(url)
-      notice.textContent='Enlace copiado'
-      clearTimeout(announce)
-      announce=setTimeout(()=>notice.textContent='',2400)
-    }catch(e){if(e.name!=='AbortError')prompt('Copia este enlace',url)}
-  }
+const share=document.getElementById('share')
+share.hidden=false
+share.onclick=async()=>{
+  const url=document.querySelector('link[rel=canonical]').href
+  try {
+    if(navigator.share){await navigator.share({title:'Fran Pasquel',url});return}
+    await navigator.clipboard.writeText(url)
+    notice.textContent='Enlace copiado'
+    clearTimeout(announce)
+    announce=setTimeout(()=>notice.textContent='',2400)
+  }catch(e){if(e.name!=='AbortError')prompt('Copia este enlace',url)}
 }
 </script></body></html>
